@@ -8,6 +8,7 @@ Datum oplevering			25/01/2023
 Contact 				marijn@funda.nl
 
 **Achtergrondinformatie**
+
 _Wie is de opdrachtgever?_
 Funda is een vastgoedplatform voor consumenten en ondernemers. Via Funda kun je huizen kopen, verkopen en huren.
 
