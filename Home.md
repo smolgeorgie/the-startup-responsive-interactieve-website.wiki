@@ -7,6 +7,7 @@ Datum aanvang			08/01/2023
 Datum oplevering			25/01/2023
 Contact 				marijn@funda.nl
 
+
 **Achtergrondinformatie**
 
 _Wie is de opdrachtgever?_
@@ -16,11 +17,14 @@ _USP:_ Funda loopt voorop met de nieuwste toepassingen van internet bij het zoek
 
 _Mijlpalen en gebeurtenissen:_ Beste Website van het Jaar 2023 in de categorie huisvesting!
 
+
 **Opdrachtomschrijving**
+
 Het maken (nabouwen) van een detailpagina en verbeteren waar nodig is in hardcode vanille html, css en javascript. Je bent vrij in het aanpassen van de website, zowel als kleuren als lay-out. Zorg ervoor dat de code mobile first wordt gebouwd. 
 
 
 **Aanleiding**
+
 De pagina werd opnieuw gebouwd door een intern team, zijn er dingen die ze mee kunnen nemen waar wij mee komen. Onze ideeën kunnen eventueel toegevoegd worden. Funda heeft veel teams die eigen pagina’s maken, wij voegen dus iets toe aan deze pagina die recentelijk herbouwd is.
 Doelstellingen
 Voor 25 januari moeten wij, als frontenders, een detailpagina aanpassen naar eigen behoren en inbreng. Zo moet de toegankelijkheid van de pagina verbeterd worden en mogen wij met nieuwe ideeën komen, zodat er een nieuwe blik en kennis op het ontwerp geworpen wordt. 
@@ -32,10 +36,14 @@ De elementen op de pagina hoeft niet interactief te zijn.
 Gebruik geen frameworks.  
 Contact prominent, een sectie met bijvoorbeeld naam/logo/nummer van de makelaar moet belangrijk in beeld zijn.
 
+
 **Relatie met andere projecten**
+
 Deze opdracht is onderdeel van de complete Funda website. 
 
+
 **Gebruikers van het eindresultaat**
+
 De website is bedoeld voor een brede doelgroep van verschillende soorten mensen. Denk hier bijvoorbeeld aan verkopers, kopers en huurders, maar ook nieuwsgierige mensen die de website gebruiken voor entertainment en vrije tijd. 
 
 [Funda assignment](https://github.com/fdnd-agency/funda/tree/main/design-challenge-sprint-6)
