@@ -56,7 +56,7 @@ Deze opdracht is onderdeel van de complete Funda website.
 
 De website is bedoeld voor een brede doelgroep van verschillende soorten mensen. Denk hier bijvoorbeeld aan verkopers, kopers en huurders, maar ook nieuwsgierige mensen die de website gebruiken voor entertainment en vrije tijd. 
 
-**Our given assignment: **
 
+### Given assignment
 [Funda assignment](https://github.com/fdnd-agency/funda/tree/main/design-challenge-sprint-6)
 
