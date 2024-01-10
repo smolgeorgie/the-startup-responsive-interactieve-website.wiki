@@ -2,9 +2,13 @@
 
 **Contactgegevens**
 Bedrijfsnaam 				Funda
+
 Voor- en achternaam			Lars Schuitema
+
 Datum aanvang			08/01/2023
+
 Datum oplevering			25/01/2023
+
 Contact 				marijn@funda.nl
 
 
