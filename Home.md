@@ -2,9 +2,9 @@
 
 ## First meeting
 
-ipsum
+On January 8 we took a visit at the Funda building to meet our client(s). Marijn and Lars took us in and started the meeting. We had a small get-to-know conversation and a talk about the given assignment. They told us we had to rebuild the existent detail webpage and give our input for some new ideas. This is for them to have a fresher look into the page and inspiration. After the meeting they gave us a small tour through the building. 
 
-## Briefing
+## Debriefing
 
 **Contactgegevens**
 Bedrijfsnaam 				Funda
