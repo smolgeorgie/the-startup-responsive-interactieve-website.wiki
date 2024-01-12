@@ -8,8 +8,8 @@ At first glance of this detail webpage, I have found some features they're missi
 
 For the second idea, there's a missing feature. You can click on the 'See all details', or 'Read the complete description' and it will expand to the full text, but there's no way to fold it back in. I want to change that. The reason for this idea, is because it makes the webpage a lot longer, which can be impractical. You can go back one page and go back in, but it will stay expanded. 
 
-Mobile first: The page is a little longer and slimmer
-Big screen: The page is more wider but the real estate agent/company add comes up and places on the right of the page. This has been discussed with Funda, and rather not be moved. 
+**Mobile first**: The page is a little longer and slimmer
+**Big screen**: The page is more wider but the real estate agent/company add comes up and places on the right of the page. This has been discussed with Funda, and rather not be moved. 
 
 ## Sketches
 
