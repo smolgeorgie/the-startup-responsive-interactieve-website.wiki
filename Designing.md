@@ -16,7 +16,8 @@ For the second idea, there's a missing feature. You can click on the 'See all de
 
 ![WhatsApp Image 2024-01-12 at 16 52 02](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/assets/144005439/9de5b4bf-2c21-4bb3-9ffc-000993a03e3e)
 
+![WhatsApp Image 2024-01-12 at 17 25 07](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/assets/144005439/b59dfb4d-240c-4487-a4b9-6152acf3fb52)
+
 ![WhatsApp Image 2024-01-12 at 17 25 08](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/assets/144005439/2e6d7ec5-1845-4b53-b1d8-deb6e114c89c)
 
-![WhatsApp Image 2024-01-12 at 17 25 07](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/assets/144005439/b59dfb4d-240c-4487-a4b9-6152acf3fb52)
 
