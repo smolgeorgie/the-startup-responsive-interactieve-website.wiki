@@ -6,7 +6,7 @@ For the assignment that's given by Funda, we have to improve an existent webpage
 
 At first glance of this detail webpage, I have found some missing features. They implemented a 'map button' on the right of the screen, with a hover on top of that button. But, without that hover, you can't really see it's clickable. In my sketch, you can see I have made a border around that button to specify you can actually click on it. This gives the customer more clearance, so they don't have to scroll all the way to the bottom every time they wanna look at the location. 
 
-For the second idea, there's a missing feature. You can click on the 'See all details', or 'Read the complete description' and it will expand to the full text, but there's no way to fold it back in. I want to change that. The reason for this idea, is because it makes the webpage a lot longer, which can be impractical. You can go back one page and go back in, but it will stay expanded. 
+For the second idea, there's a missing feature. You can click on the 'See all details', or 'Read the complete description' and it will expand to the full text, but there's no way to fold it back in. I want to change that. The reason for this idea, is because it makes the webpage a lot longer, which can be impractical. You can go back one page and go back in, but it will stay extended. 
 
 **Mobile first**: The page is a little longer and slimmer
 
