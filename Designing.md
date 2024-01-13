@@ -1,6 +1,6 @@
 # Sketch 1
 
-For the assignment that's given from Funda, we have to improve an existent webpage. The webpage is already redesigned and live on their website. For my input, I want to look at the design and the missing features or details that can be more specific or less. 
+For the assignment that's given by Funda, we have to improve an existent webpage. The webpage is already redesigned and live on their website. For my input, I want to look at the design and the missing features or details that can be more specific or less. 
 
 ## My thought process
 
