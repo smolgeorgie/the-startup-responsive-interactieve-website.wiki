@@ -14,5 +14,7 @@ The user wants to look into a housing and see what it is about. Like the photo's
 
 ## Users
 
+Inez
+Viktor
 
 ## Comments / Tips
