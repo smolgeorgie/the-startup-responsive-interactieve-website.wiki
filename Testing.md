@@ -39,6 +39,6 @@ The user wants to look into a housing and see what it is about. Like the photo's
 
 * [Anna issue straytag](https://github.com/Anna-Kyra/the-startup-responsive-interactieve-website/issues/12)
 * [Kaan issue contrast](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues/17)
-* [Kaan issue toegankelijkheid](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues/18)
-* [Annelinde issue toegankelijkeheid](https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/issues/4)
+* [Kaan issue accessibility](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues/18)
+* [Annelinde issue accessibility](https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/issues/4)
 
