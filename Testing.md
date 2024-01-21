@@ -20,5 +20,14 @@ The user wants to look into a housing and see what it is about. Like the photo's
 
 ## Comments / Tips
 
-# Testing on others
+# Issues received
+
+[Annelinde issue #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/8)
+[Anna issue #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/4)
+[Anna issue #2](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/5)
+[Anna issue #3](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/6)
+[Anna issue #4](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/7)
+[Kaan issues #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/2)
+
+# Issues given
 
