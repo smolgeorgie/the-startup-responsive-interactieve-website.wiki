@@ -24,7 +24,11 @@ The user wants to look into a housing and see what it is about. Like the photo's
 2. I should fix my button and build it in a different way, like switching of javascript because clearly the one I'm using isn't working at all. 
 3. I should also look into expanding my map with some javascript to make it more responsive and accessible. 
 
-# Issues received
+# Issues
+
+For the user tests, we had to look into each other's work and shoot some issues in the repositories. 
+
+## Issues received
 
 * [Annelinde issue #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/8)
 * [Anna issue #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/4)
@@ -35,7 +39,7 @@ The user wants to look into a housing and see what it is about. Like the photo's
 * [Viktor issues #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/9)
 * [Viktor issues #2](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/10)
 
-# Issues given
+## Issues given
 
 * [Anna issue straytag](https://github.com/Anna-Kyra/the-startup-responsive-interactieve-website/issues/12)
 * [Kaan issue contrast](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues/17)
