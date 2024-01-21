@@ -42,4 +42,5 @@ The user wants to look into a housing and see what it is about. Like the photo's
 * [Kaan issue accessibility](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues/18)
 * [Annelinde issue accessibility](https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/issues/4)
 * [Viktor issue article ](https://github.com/Vikkeyeftimov/the-startup-responsive-interactieve-website/issues/9)
+* [Viktor issue lang](https://github.com/Vikkeyeftimov/the-startup-responsive-interactieve-website/issues/10)
 
