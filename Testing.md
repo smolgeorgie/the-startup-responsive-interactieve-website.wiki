@@ -39,6 +39,10 @@ For the user tests, we had to look into each other's work and shoot some issues 
 * [Viktor issues #1](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/9)
 * [Viktor issues #2](https://github.com/smolgeorgie/the-startup-responsive-interactieve-website/issues/10)
 
+### Global explanation of issues
+
+There are some mistakes and things that aren't responsive yet, like my button doesn't work entirely and my expandable text button neither. They have given me some solutions to resolve these problems, like some new javascript code and ideas. 
+
 ## Issues given
 
 * [Anna issue straytag](https://github.com/Anna-Kyra/the-startup-responsive-interactieve-website/issues/12)
