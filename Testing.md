@@ -20,7 +20,9 @@ The user wants to look into a housing and see what it is about. Like the photo's
 
 ## Comments / Tips
 
-The overall website looks good, but there's still too little content compared to the actual funda detail page. I should fix my button and build it in a different way, like switching of javascript because clearly the one I'm using isn't working at all. I should also look into expanding my map with some javascript to make it more responsive and accessible. 
+1. The overall website looks good, but there's still too little content compared to the actual funda detail page. 
+2. I should fix my button and build it in a different way, like switching of javascript because clearly the one I'm using isn't working at all. 
+3. I should also look into expanding my map with some javascript to make it more responsive and accessible. 
 
 # Issues received
 
